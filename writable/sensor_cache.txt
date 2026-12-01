@@ -1,0 +1,1 @@
+{"c":0,"r_pct":0,"g_pct":0,"b_pct":0,"kategori":"KOSONG","total_saldo":26000,"waktu":"17:06:52","ts_ms":1796116012652}

@@ -1,0 +1,78 @@
+/* ==========================================================================
+   CUSTOM STYLING - KOTAK AMAL DIGITAL DASHBOARD
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+/* Background Masjid dengan Efek Overlay Lembut */
+.bg-masjid-real {
+  background-image:
+    linear-gradient(rgba(10, 40, 25, 0.3), rgba(5, 25, 15, 0.45)),
+    url("../images/bg-masjid.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* Efek Glassmorphism Card */
+.glass-card {
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  box-shadow: 0 10px 30px rgba(15, 45, 30, 0.15);
+}
+
+.glass-green {
+  background: rgba(113, 158, 130, 0.95);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 10px 25px rgba(15, 45, 30, 0.18);
+}
+
+/* Animasi Indikator Koneksi */
+.pulse-dot {
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.85);
+  }
+}
+
+/* Progress bar */
+.progress-track {
+  background: #e5eae6;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.4s ease;
+}
+
+/* Responsif untuk Mobile */
+@media (max-width: 640px) {
+  .bg-masjid-real {
+    background-attachment: scroll;
+  }
+}
